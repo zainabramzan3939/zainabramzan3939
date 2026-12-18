@@ -2,57 +2,88 @@
 
 ### AI & Automation Specialist | Building Smarter Digital Solutions
 
-I work with AI tools and automation technologies to build practical digital solutions that help businesses improve workflows, customer communication, and daily operations.
+I'm an AI & Automation Specialist passionate about building intelligent digital solutions, automating business processes, and exploring innovative AI technologies.
 
-I focus on combining automation, AI agents, and creative digital experiences to solve real business problems.
+I work on practical projects that combine AI tools, automation workflows, chatbots, voice agents, and creative AI content to solve real-world business challenges.
+
+I build practical AI-powered solutions, intelligent assistants, and automation workflows that help businesses streamline operations, improve customer communication, and create better digital experiences.
+
+My focus is on combining AI, automation, and creative technology to solve real-world business challenges.
 
 ---
 
 ## 🚀 What I Do
 
-- **AI Automation:** Workflow automation using n8n.
-- **AI Chatbots:** WhatsApp, Instagram, and Facebook Messenger assistants.
-- **AI Voice Agents:** Voice-based customer support and lead qualification solutions.
+- **AI Automation:** Smart business workflows and process automation using n8n.
+- **AI Chatbots:** WhatsApp, Instagram, and Facebook Messenger AI assistants.
+- **AI Voice Agents:** Voice-based customer support, appointment handling, and lead qualification.
 - **AI Creative Content:** AI UGC ads, product advertisements, and promotional videos.
-- **AI-Powered Solutions:** Practical AI integrations and business tools.
+- **AI-Powered Solutions:** Intelligent business tools, integrations, and digital experiences.
 
-## 🛠️ Tools & Technologies
+---
 
-- n8n
+## 🛠️ Tech Stack & Skills
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/AI_Tools-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Automation](https://img.shields.io/badge/Automation-008CBA?style=for-the-badge)
+![Chatbots](https://img.shields.io/badge/AI_Chatbots-16A085?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API_Integration-333333?style=for-the-badge)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Automation-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+
+**Core Skills:**
+- n8n Workflow Automation
 - AI Agents & Chatbots
 - Prompt Engineering
-- AI Content Creation
-- Workflow Automation
 - API Integrations
+- AI Content Creation
+- Business Process Automation
+
+---
 
 ## 📂 Featured Projects
 
-Here are some areas I explore through my demos and portfolio projects:
+I explore and build practical demos and concepts across different areas of AI and automation.
 
-- WhatsApp AI Assistant
-- n8n Lead Generation Automation
-- AI Customer Support Chatbot
-- AI Voice Agent Concepts
-- AI UGC & Product Advertisement Videos
+| Project | Description |
+|---|---|
+| WhatsApp AI Assistant | AI-powered customer communication and order management |
+| n8n Lead Generation | Automated business prospecting and lead collection |
+| AI Customer Support | Intelligent customer support chatbot concepts |
+| AI Voice Agent | Voice-based business communication solutions |
+| AI Creative Ads | UGC, product advertisements, and promotional videos |
+
+---
 
 ## 💼 About NextEdge Services
 
-NextEdge Services is my independent digital solutions brand, focused on AI automation, intelligent assistants, and creative digital experiences.
+**NextEdge Services** is my independent digital solutions brand, focused on AI automation, intelligent assistants, and creative digital experiences.
 
-**My approach:** Understand the problem → Design the solution → Build → Test → Improve.
+My approach:
 
-## 🌐 Connect With Me
+**Understand → Design → Build → Test → Improve**
 
-- **Portfolio:** [https://zainabramzanportfolio.netlify.app/](https://zainabramzanportfolio.netlify.app/)
-- **LinkedIn:** [https://www.linkedin.com/in/zainab-ramzan-j3939/](https://www.linkedin.com/in/zainab-ramzan-j3939/)
-- **GitHub:** [https://github.com/zainabramzan393](https://github.com/zainabramzan393)
-- **Email:** [nextedgeservices39@gmail.com](mailto\:nextedgeservices39@gmail.com)
-- **Facebook:** [https://www.facebook.com/zainabramzan3939/](https://www.facebook.com/zainabramzan3939/)
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zainabramzan3939&show_icons=true&theme=tokyonight&hide_border=true)
+
+---
+
+## 🌐 Let's Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge&logo=googlechrome)](https://zainabramzanportfolio.netlify.app/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/zainab-ramzan-j3939/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/zainabramzan3939)
+
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/zainabramzan3939/)
+
+📧 **Email:** nextedgeservices39@gmail.com
 
 ---
 
 *Building, learning, experimenting, and creating smarter digital experiences.*
-
-**zainabramzan3939/zainabramzan3939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-
