@@ -6,8 +6,6 @@ I'm an AI & Automation Specialist passionate about building intelligent digital 
 
 I work on practical projects that combine AI tools, automation workflows, chatbots, voice agents, and creative AI content to solve real-world business challenges.
 
-I build practical AI-powered solutions, intelligent assistants, and automation workflows that help businesses streamline operations, improve customer communication, and create better digital experiences.
-
 My focus is on combining AI, automation, and creative technology to solve real-world business challenges.
 
 ---
